@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@if (Context.Request.Query["message"] == "LogoutSuccess")
+{
+    <div class="alert alert-success alter-dismissable fade show">
+        <p>Success! You've been logged out.</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+
+    </div>
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to the World's Most Basic Authentication App!</h1>
+</div>
