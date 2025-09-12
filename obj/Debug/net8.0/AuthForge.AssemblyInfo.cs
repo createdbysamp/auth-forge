@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AuthForge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8fb846995e089937886e9136dcbed8ec48e1cf3f")]
 [assembly: System.Reflection.AssemblyProductAttribute("AuthForge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AuthForge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
